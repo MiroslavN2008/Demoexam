@@ -1,0 +1,15 @@
+digraph G { graph [rankdir=LR,bgcolor="white",pad="0.3",nodesep="0.5",ranksep="0.8",label="Переходы ключевого сценария",labelloc=t,fontname="Arial",fontsize=20]; node [shape=box,style="rounded,filled",fillcolor="#f1f5f0",color="#42633e",fontname="Arial",fontsize=13,margin="0.2"]; edge [fontname="Arial",fontsize=11,color="#475569"];
+L [label="Э1 Вход"];
+O [label="Э2 Список заказов"];
+F [label="Э3 Заполненная форма"];
+E [label="Э4 Ошибка данных"];
+W [label="Э5 Ожидание"];
+S [label="Э6 Результат"];
+L -> O [label="успешный вход"];
+O -> F [label="открыть заказ"];
+F -> E [label="неверные позиции"];
+E -> F [label="исправить"];
+F -> W [label="сохранить"];
+W -> S [label="успех"];
+S -> O [label="к списку"];
+}

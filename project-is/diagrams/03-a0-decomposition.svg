@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850"><rect width="100%" height="100%" fill="white"/>
+<text x="600.0" y="30" font-family="Arial" font-size="22" text-anchor="middle" fill="#17351c">IDEF0 A0. Декомпозиция</text>
+<rect x="140" y="190" width="190" height="100" fill="#f1f5f0" stroke="#42633e"/>
+<text x="235.0" y="235.0" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">A1 Проверить</text>
+<text x="235.0" y="255.0" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">полномочия</text>
+<rect x="390" y="310" width="190" height="100" fill="#f1f5f0" stroke="#42633e"/>
+<text x="485.0" y="355.0" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">A2 Подготовить</text>
+<text x="485.0" y="375.0" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">каталог</text>
+<rect x="650" y="430" width="190" height="100" fill="#f1f5f0" stroke="#42633e"/>
+<text x="745.0" y="475.0" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">A3 Проверить</text>
+<text x="745.0" y="495.0" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">заказ</text>
+<rect x="900" y="550" width="190" height="100" fill="#f1f5f0" stroke="#42633e"/>
+<text x="995.0" y="595.0" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">A4 Сохранить</text>
+<text x="995.0" y="615.0" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">результат</text>
+<line x1="20" y1="240" x2="140" y2="240" stroke="#344e35" />
+<line x1="140" y1="240" x2="130.99552897647322" y2="244.3496553411123" stroke="#344e35" />
+<line x1="140" y1="240" x2="130.99552897647322" y2="235.6503446588877" stroke="#344e35" />
+<text x="80.0" y="230.0" font-family="Arial" font-size="12" text-anchor="middle" fill="#17351c">I1 / I2</text>
+<line x1="330" y1="240" x2="390" y2="360" stroke="#344e35" />
+<line x1="390" y1="360" x2="382.08262812942456" y2="353.8913812802712" stroke="#344e35" />
+<line x1="390" y1="360" x2="389.86352814656226" y2="350.00093127170237" stroke="#344e35" />
+<text x="360.0" y="290.0" font-family="Arial" font-size="12" text-anchor="middle" fill="#17351c">Доступ</text>
+<line x1="580" y1="360" x2="650" y2="480" stroke="#344e35" />
+<line x1="650" y1="480" x2="641.7057674412407" y2="474.41379321352883" stroke="#344e35" />
+<line x1="650" y1="480" x2="649.2200484609066" y2="470.0304626187237" stroke="#344e35" />
+<text x="615.0" y="410.0" font-family="Arial" font-size="12" text-anchor="middle" fill="#17351c">Артикулы</text>
+<line x1="840" y1="480" x2="900" y2="600" stroke="#344e35" />
+<line x1="900" y1="600" x2="892.0826281294245" y2="593.8913812802713" stroke="#344e35" />
+<line x1="900" y1="600" x2="899.8635281465623" y2="590.0009312717024" stroke="#344e35" />
+<text x="870.0" y="530.0" font-family="Arial" font-size="12" text-anchor="middle" fill="#17351c">Проверено</text>
+<line x1="20" y1="480" x2="650" y2="480" stroke="#344e35" />
+<line x1="650" y1="480" x2="640.9955289764732" y2="484.3496553411123" stroke="#344e35" />
+<line x1="650" y1="480" x2="640.9955289764732" y2="475.6503446588877" stroke="#344e35" />
+<text x="335.0" y="470.0" font-family="Arial" font-size="12" text-anchor="middle" fill="#17351c">I2 Заказ</text>
+<line x1="485" y1="310" x2="485" y2="80" stroke="#344e35" />
+<line x1="485" y1="80" x2="489.3496553411123" y2="89.00447102352678" stroke="#344e35" />
+<line x1="485" y1="80" x2="480.6503446588877" y2="89.00447102352678" stroke="#344e35" />
+<text x="485.0" y="185.0" font-family="Arial" font-size="12" text-anchor="middle" fill="#17351c">O1 Каталог</text>
+<line x1="745" y1="430" x2="745" y2="80" stroke="#344e35" />
+<line x1="745" y1="80" x2="749.3496553411123" y2="89.00447102352678" stroke="#344e35" />
+<line x1="745" y1="80" x2="740.6503446588877" y2="89.00447102352678" stroke="#344e35" />
+<text x="745.0" y="245.0" font-family="Arial" font-size="12" text-anchor="middle" fill="#17351c">O3 Ошибка</text>
+<line x1="1090" y1="600" x2="1180" y2="600" stroke="#344e35" />
+<line x1="1180" y1="600" x2="1170.9955289764732" y2="604.3496553411123" stroke="#344e35" />
+<line x1="1180" y1="600" x2="1170.9955289764732" y2="595.6503446588877" stroke="#344e35" />
+<text x="1135.0" y="590.0" font-family="Arial" font-size="12" text-anchor="middle" fill="#17351c">O2</text>
+<line x1="230" y1="115" x2="230" y2="190" stroke="#344e35" />
+<line x1="230" y1="190" x2="225.6503446588877" y2="180.99552897647322" stroke="#344e35" />
+<line x1="230" y1="190" x2="234.3496553411123" y2="180.99552897647322" stroke="#344e35" />
+<text x="230.0" y="142.5" font-family="Arial" font-size="12" text-anchor="middle" fill="#17351c">C1</text>
+<line x1="745" y1="115" x2="745" y2="430" stroke="#344e35" />
+<line x1="745" y1="430" x2="740.6503446588877" y2="420.9955289764732" stroke="#344e35" />
+<line x1="745" y1="430" x2="749.3496553411123" y2="420.9955289764732" stroke="#344e35" />
+<text x="745.0" y="262.5" font-family="Arial" font-size="12" text-anchor="middle" fill="#17351c">C2</text>
+<line x1="230" y1="760" x2="230" y2="290" stroke="#344e35" />
+<line x1="230" y1="290" x2="234.3496553411123" y2="299.0044710235268" stroke="#344e35" />
+<line x1="230" y1="290" x2="225.6503446588877" y2="299.0044710235268" stroke="#344e35" />
+<text x="230.0" y="515.0" font-family="Arial" font-size="12" text-anchor="middle" fill="#17351c">M1</text>
+<line x1="995" y1="760" x2="995" y2="650" stroke="#344e35" />
+<line x1="995" y1="650" x2="999.3496553411123" y2="659.0044710235268" stroke="#344e35" />
+<line x1="995" y1="650" x2="990.6503446588877" y2="659.0044710235268" stroke="#344e35" />
+<text x="995.0" y="695.0" font-family="Arial" font-size="12" text-anchor="middle" fill="#17351c">M2</text>
+<text x="600" y="820" font-family="Arial" font-size="14" text-anchor="middle" fill="#17351c">C1 — права. C2 — валидация. M1 — сотрудники. M2 — приложение и хранилище.</text>
+</svg>

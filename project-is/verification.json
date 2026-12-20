@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-20",
+  "environment": "macOS / PHP 8.1.34 / SQLite, isolated copy",
+  "results": [
+    {
+      "test": "Guest catalog",
+      "passed": true
+    },
+    {
+      "test": "Guest editor denied",
+      "passed": true
+    },
+    {
+      "test": "Admin login",
+      "passed": true
+    },
+    {
+      "test": "Delivery before ordered rejected",
+      "passed": true
+    },
+    {
+      "test": "Zero quantity rejected",
+      "passed": true
+    },
+    {
+      "test": "Unknown SKU rejected",
+      "passed": true
+    },
+    {
+      "test": "Rollback preserved order",
+      "passed": true
+    },
+    {
+      "test": "Valid order save",
+      "passed": true
+    },
+    {
+      "test": "Manager orders visible",
+      "passed": true
+    },
+    {
+      "test": "Manager editor denied",
+      "passed": true
+    },
+    {
+      "test": "SQLite integrity",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+digraph G { graph [rankdir=LR,bgcolor="white",pad="0.3",nodesep="0.5",ranksep="0.8",label="DFD. Контекст",labelloc=t,fontname="Arial",fontsize=20]; node [shape=box,style="rounded,filled",fillcolor="#f1f5f0",color="#42633e",fontname="Arial",fontsize=13,margin="0.2"]; edge [fontname="Arial",fontsize=11,color="#475569"];
+G [label="Гость / клиент"];
+S [label="Менеджер"];
+A [label="Администратор"];
+P [label="0 Каталог и заказы"];
+G -> P [label="запрос каталога / учётные данные"];
+P -> G [label="каталог / результат входа"];
+S -> P [label="поиск / запрос заказов"];
+P -> S [label="выборка / список заказов"];
+A -> P [label="данные товара / заказа"];
+P -> A [label="результат сохранения / ошибка"];
+}

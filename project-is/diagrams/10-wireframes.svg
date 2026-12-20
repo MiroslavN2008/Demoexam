@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1100"><rect width="100%" height="100%" fill="white"/>
+<text x="750.0" y="30" font-family="Arial" font-size="22" text-anchor="middle" fill="#17351c">Каркасы ключевого сценария UC5</text>
+<rect x="20" y="70" width="460" height="470" fill="none" stroke="#42633e"/>
+<text x="250" y="105" font-family="Arial" font-size="20" text-anchor="middle" fill="#17351c">Э1 Вход</text>
+<rect x="40" y="135" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="250.0" y="172.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Логин</text>
+<rect x="40" y="220" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="250.0" y="257.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Пароль</text>
+<rect x="40" y="305" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="250.0" y="342.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Войти</text>
+<rect x="520" y="70" width="460" height="470" fill="none" stroke="#42633e"/>
+<text x="750" y="105" font-family="Arial" font-size="20" text-anchor="middle" fill="#17351c">Э2 Список заказов</text>
+<rect x="540" y="135" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="750.0" y="172.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Заказ № 1</text>
+<rect x="540" y="220" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="750.0" y="257.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">F635R4 × 2</text>
+<rect x="540" y="305" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="750.0" y="342.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Открыть заказ</text>
+<rect x="1020" y="70" width="460" height="470" fill="none" stroke="#42633e"/>
+<text x="1250" y="105" font-family="Arial" font-size="20" text-anchor="middle" fill="#17351c">Э3 Форма</text>
+<rect x="1040" y="135" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="1250.0" y="172.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Дата заказа / выдачи</text>
+<rect x="1040" y="220" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="1250.0" y="257.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Пункт / статус</text>
+<rect x="1040" y="305" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="1250.0" y="342.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Артикул:количество</text>
+<rect x="1040" y="390" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="1250.0" y="427.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Сохранить</text>
+<rect x="20" y="580" width="460" height="470" fill="none" stroke="#42633e"/>
+<text x="250" y="615" font-family="Arial" font-size="20" text-anchor="middle" fill="#17351c">Э4 Ошибка</text>
+<rect x="40" y="645" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="250.0" y="682.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Количество должно быть от 1</text>
+<rect x="40" y="730" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="250.0" y="767.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">F635R4:0</text>
+<rect x="40" y="815" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="250.0" y="852.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Исправить</text>
+<rect x="520" y="580" width="460" height="470" fill="none" stroke="#42633e"/>
+<text x="750" y="615" font-family="Arial" font-size="20" text-anchor="middle" fill="#17351c">Э5 Ожидание</text>
+<rect x="540" y="645" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="750.0" y="682.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Сохраняем заказ…</text>
+<rect x="540" y="730" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="750.0" y="767.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Сохранение недоступно</text>
+<rect x="1020" y="580" width="460" height="470" fill="none" stroke="#42633e"/>
+<text x="1250" y="615" font-family="Arial" font-size="20" text-anchor="middle" fill="#17351c">Э6 Результат</text>
+<rect x="1040" y="645" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="1250.0" y="682.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Заказ № 1 сохранён</text>
+<rect x="1040" y="730" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="1250.0" y="767.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">Состав подтверждён</text>
+<rect x="1040" y="815" width="420" height="65" fill="#f1f5f0" stroke="#42633e"/>
+<text x="1250.0" y="852.5" font-family="Arial" font-size="15" text-anchor="middle" fill="#17351c">К списку</text>
+</svg>

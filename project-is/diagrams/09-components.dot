@@ -1,0 +1,13 @@
+digraph G { graph [rankdir=LR,bgcolor="white",pad="0.3",nodesep="0.5",ranksep="0.8",label="Логические компоненты программы",labelloc=t,fontname="Arial",fontsize=20]; node [shape=box,style="rounded,filled",fillcolor="#f1f5f0",color="#42633e",fontname="Arial",fontsize=13,margin="0.2"]; edge [fontname="Arial",fontsize=11,color="#475569"];
+UI [label="Веб-интерфейс\nHTML / CSS"];
+AUTH [label="Доступ\nсессия / роль"];
+CAT [label="Каталог\nзагрузка / фильтрация"];
+ORD [label="Управление заказами\nвалидация / транзакция"];
+DATA [label="Хранилище\nPDO / SQLite"];
+UI -> AUTH [label="login/logout"];
+UI -> CAT [label="products / filters.js"];
+UI -> ORD [label="orders / order"];
+AUTH -> DATA [label="users / roles"];
+CAT -> DATA [label="products / справочники"];
+ORD -> DATA [label="orders / order_items"];
+}
