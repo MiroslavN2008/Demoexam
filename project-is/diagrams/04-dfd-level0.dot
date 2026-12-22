@@ -1,4 +1,4 @@
-digraph G {graph [rankdir=LR,label="DFD. Уровень 0",labelloc=t,fontname="Arial",fontsize=24,nodesep=.65,ranksep=1]; node [fontname="Arial",fontsize=14,style=filled];edge [fontname="Arial",fontsize=11];
+digraph G {graph [rankdir=LR,label="DFD. Уровень 0",labelloc=t,fontname="Arial",fontsize=24,nodesep=.65,ranksep=1.1,splines=polyline]; node [fontname="Arial",fontsize=14,style=filled];edge [fontname="Arial",fontsize=11];
 G [label="Гость / клиент",shape=box,fillcolor="#f7f7f7"];
 M [label="Менеджер",shape=box,fillcolor="#f7f7f7"];
 A [label="Администратор",shape=box,fillcolor="#f7f7f7"];
@@ -6,26 +6,29 @@ P1 [label="1 Проверить доступ",shape=ellipse,fillcolor="#e6f0dc"]
 P2 [label="2 Получить каталог",shape=ellipse,fillcolor="#e6f0dc"];
 P3 [label="3 Проверить товар",shape=ellipse,fillcolor="#e6f0dc"];
 P4 [label="4 Обработать заказ",shape=ellipse,fillcolor="#e6f0dc"];
-D1 [label="D1 Учётные записи",shape=record,fillcolor="#e4eef8"];
-D2 [label="D2 Каталог",shape=record,fillcolor="#e4eef8"];
-D3 [label="D3 Заказы и позиции",shape=record,fillcolor="#e4eef8"];
+D1 [label="{D1|Учётные записи}",shape=record,fillcolor="#e4eef8"];
+D2 [label="{D2|Каталог}",shape=record,fillcolor="#e4eef8"];
+D3 [label="{D3|Заказы и позиции}",shape=record,fillcolor="#e4eef8"];
+{rank=same; G; M; A;}
+{rank=same; P1; P2; P3; P4;}
+{rank=same; D1; D2; D3;}
 G->P1 [label="Учётные данные"];
-D1->P1 [label="Роль / хеш"];
-P1->G [label="Результат входа"];
+D1->P1 [label="Роль / хеш",constraint=false];
+P1->G [label="Результат входа",constraint=false];
 G->P2 [label="Запрос каталога"];
 M->P2 [label="Поиск"];
-D2->P2 [label="Товары"];
-P2->G [label="Каталог"];
-P2->M [label="Выборка"];
+D2->P2 [label="Товары",constraint=false];
+P2->G [label="Каталог",constraint=false];
+P2->M [label="Выборка",constraint=false];
 A->P3 [label="Данные товара"];
 P3->D2 [label="Изменение"];
-P3->A [label="Результат / ошибка"];
+P3->A [label="Результат / ошибка",constraint=false];
 A->P4 [label="Данные заказа"];
 M->P4 [label="Запрос списка"];
-D1->P4 [label="Пользователи"];
-D2->P4 [label="Артикулы"];
-D3->P4 [label="Заказы"];
+D1->P4 [label="Пользователи",constraint=false];
+D2->P4 [label="Артикулы",constraint=false];
+D3->P4 [label="Заказы",constraint=false];
 P4->D3 [label="Заказ и позиции"];
-P4->A [label="Результат / ошибка"];
-P4->M [label="Список"];
+P4->A [label="Результат / ошибка",constraint=false];
+P4->M [label="Список",constraint=false];
 }
