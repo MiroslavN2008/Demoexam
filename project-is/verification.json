@@ -46,5 +46,6 @@
       "test": "SQLite integrity",
       "passed": true
     }
-  ]
+  ],
+  "regression_date": "2026-12-22"
 }

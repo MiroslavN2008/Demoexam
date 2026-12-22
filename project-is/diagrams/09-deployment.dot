@@ -1,9 +1,0 @@
-digraph G { graph [rankdir=LR,bgcolor="white",pad="0.3",nodesep="0.5",ranksep="0.8",label="Учебное развёртывание на Mac",labelloc=t,fontname="Arial",fontsize=20]; node [shape=box,style="rounded,filled",fillcolor="#f1f5f0",color="#42633e",fontname="Arial",fontsize=13,margin="0.2"]; edge [fontname="Arial",fontsize=11,color="#475569"];
-B [label="Среда 1\nБраузер пользователя\nHTML, CSS, JS"];
-P [label="Среда 2\nPHP-процесс\npublic/index.php"];
-F [label="Среда 3\nФайловая система Mac\nshop.sqlite, public/images"];
-A [label="Архив исходников\nGitHub / ZIP"];
-B -> P [label="HTTP 127.0.0.1:8784"];
-P -> F [label="PDO SQLite / файлы"];
-A -> F [label="распаковка проекта"];
-}

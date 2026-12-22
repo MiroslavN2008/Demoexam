@@ -1,12 +1,12 @@
-digraph G { graph [rankdir=LR,bgcolor="white",pad="0.3",nodesep="0.5",ranksep="0.8",label="DFD. Контекст",labelloc=t,fontname="Arial",fontsize=20]; node [shape=box,style="rounded,filled",fillcolor="#f1f5f0",color="#42633e",fontname="Arial",fontsize=13,margin="0.2"]; edge [fontname="Arial",fontsize=11,color="#475569"];
-G [label="Гость / клиент"];
-S [label="Менеджер"];
-A [label="Администратор"];
-P [label="0 Каталог и заказы"];
-G -> P [label="запрос каталога / учётные данные"];
-P -> G [label="каталог / результат входа"];
-S -> P [label="поиск / запрос заказов"];
-P -> S [label="выборка / список заказов"];
-A -> P [label="данные товара / заказа"];
-P -> A [label="результат сохранения / ошибка"];
+digraph G {graph [rankdir=LR,label="DFD. Контекст",labelloc=t,fontname="Arial",fontsize=24,nodesep=.65,ranksep=1]; node [fontname="Arial",fontsize=14,style=filled];edge [fontname="Arial",fontsize=11];
+G [label="Гость / клиент",shape=box,fillcolor="#f7f7f7"];
+M [label="Менеджер",shape=box,fillcolor="#f7f7f7"];
+A [label="Администратор",shape=box,fillcolor="#f7f7f7"];
+P [label="0 Каталог и заказы",shape=ellipse,fillcolor="#e6f0dc"];
+G->P [label="Запрос / учётные данные"];
+P->G [label="Каталог / результат входа"];
+M->P [label="Поиск / запрос списка"];
+P->M [label="Выборка / заказы"];
+A->P [label="Данные товара / заказа"];
+P->A [label="Результат / ошибка"];
 }
